@@ -1,5 +1,4 @@
-Wiki for data preprocessing and analysis.
-
+The steps required for preprocessing and analysis:
 # Data preprocessing
 ## 0. Find out what data exists
 * Query xnat to find all imaging sessions that include useable data for T2*
@@ -28,6 +27,13 @@ Wiki for data preprocessing and analysis.
 * Data for all subjects is combined into one csv file using `03_combine_data_TEMPLATE.sh` (which also uses `relabel_03_2_TEMPLATE.m`.
 
 # Analysis
+## 1. Compile all the data
+### `compileData.R`
+* `compileData.R` takes the csv generated for the R2* data and combines it with appropriate demographic and cognitive factor score data.
 
+## 2. Conduct the analyses.
+### `GAMM_Models.Rmd `
+* `GAMM_Models.Rmd ` executes the GAMMs for `age` and `age*cognition` effects.
+* There is detailed info contained within the script, but in brief, the script determines the best model to use and then confirms statistical significance using a parametric bootstrap likelihood ratio test.
 
 
