@@ -6,15 +6,15 @@ All the code for data preprocessing can be found here:
 
 Processed data is here: 
 
-`/data/jux/BBL/projects/brain_iron/t2starData` . 
+`/data/jux/BBL/projects/brain_iron/t2starData`  
 
 Code for the stats is here: 
 
-`/data/jux/BBL/projects/brain_iron/scripts/PublicationScripts` . 
+`/data/jux/BBL/projects/brain_iron/scripts/PublicationScripts`  
 
 Additional data (demographics, behavioral, QC, etc) is here:
 
- `/data/jux/BBL/projects/brain_iron/input_data` . 
+ `/data/jux/BBL/projects/brain_iron/input_data`  
 
 
 ***
