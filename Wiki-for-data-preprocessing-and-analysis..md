@@ -45,7 +45,8 @@ The steps required for preprocessing and analysis:
 
 ## 3. Extract the basal ganglia ROIs
 * ROIs were created using ANTs joint label fusion on the PNC group template. These ROIs are applied to each subject's data.  
-###`02_extract_ROIs_TEMPLATE.sh`
+
+### `02_extract_ROIs_TEMPLATE.sh`
 * Average R2* signal is extracted for all ROIs in the JLF template using `02_extract_ROIs_TEMPLATE.sh`
 ### `03_combine_data_TEMPLATE.sh`
 * Data for all subjects is combined into one csv file using `03_combine_data_TEMPLATE.sh` (which also uses `relabel_03_2_TEMPLATE.m`.
