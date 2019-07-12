@@ -44,7 +44,7 @@ The steps required for preprocessing and analysis:
 * `01_2_normalize_to_template` handles spatial normalization to the PNC group template.
 
 ## 3. Extract the basal ganglia ROIs
-* ROIs were created using ANTs joint label fusion on the PNC group template. These ROIs are applied to each subject's data.
+* ROIs were created using ANTs joint label fusion on the PNC group template. These ROIs are applied to each subject's data.  
 ###`02_extract_ROIs_TEMPLATE.sh`
 * Average R2* signal is extracted for all ROIs in the JLF template using `02_extract_ROIs_TEMPLATE.sh`
 ### `03_combine_data_TEMPLATE.sh`
