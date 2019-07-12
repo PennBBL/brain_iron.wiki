@@ -1,3 +1,25 @@
+### For Josiane:
+
+All the code for data preprocessing can be found here: 
+
+`/data/jux/BBL/projects/brain_iron/scripts ` 
+
+Processed data is here: 
+
+`/data/jux/BBL/projects/brain_iron/t2starData` . 
+
+Code for the stats is here: 
+
+`/data/jux/BBL/projects/brain_iron/scripts/PublicationScripts` . 
+
+Additional data (demographics, behavioral, QC, etc) is here:
+
+ `/data/jux/BBL/projects/brain_iron/input_data` . 
+
+
+***
+
+
 The steps required for preprocessing and analysis:
 # Data preprocessing
 ## 0. Find out what data exists
